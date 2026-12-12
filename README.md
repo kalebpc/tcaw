@@ -10,7 +10,7 @@ Version 2.1 Dec 10, 2026
 - Added dynamic item creation for main menu
 
 What this means:
-  - Can now add new metric to track by adding entry to `Main Menu Dictionary` below
+  - Can now add new metric to track by adding entry to `Main Menu Dictionary`
 
 Minor modifications:
 - Added confirmation sound when metadata is stored to file
