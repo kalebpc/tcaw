@@ -1,6 +1,10 @@
 ## Track Calories and Weight
 ### TCAW 2.0 and 3 support lib shortcuts. 4 Shortcuts that make one "app".
 
+Version 2.1.2 - 2026-12-14
+
+- Added Food input
+
 Version 2.11 Dec 12, 2026
 
 - Added Macros input
@@ -17,12 +21,12 @@ Minor modifications:
 - Added support shortcuts dictionary
 - Added Get Text from input under menu selected item
 
-### [TCAW 2.0](https://www.icloud.com/shortcuts/1a2ef993b1e14de5973e47641cbf0b4d)
+### [TCAW 2.0](https://www.icloud.com/shortcuts/2d2bb5a9aed54b159453972156604e5a)
 - Main shortcut
-### [Sub menu lib](https://www.icloud.com/shortcuts/9bd0fddb9baa40718a03e57c461b593f)
+### [Sub menu lib](https://www.icloud.com/shortcuts/bbda1a8781754297bdcdf4d0714e8f65)
 *required
 - Run by TCAW 2.0 for submenu
-### [Storage lib](https://www.icloud.com/shortcuts/0c3354f5aa52455682d67bd1b3bdf14b)
+### [Storage lib](https://www.icloud.com/shortcuts/9ed42df50bec47868a0292817ff3120c)
 *required
 - Target this shortcut using a daily automation to automatically save inputs to data.csv
 - Not directly run from TCAW 2.0
