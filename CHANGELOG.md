@@ -8,6 +8,7 @@
 ## 2.1.2 - 2026-12-14
 ### Added
 - Food input
+- Toggle to hide/show main menu icons in options menu
 
 ## 2.1.1 - 2026-12-12
 ### Added
