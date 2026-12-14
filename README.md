@@ -4,6 +4,7 @@
 Version 2.1.2 - 2026-12-14
 
 - Added Food input
+- Added toggle to hide/show main menu icons
 
 Version 2.11 Dec 12, 2026
 
@@ -21,7 +22,7 @@ Minor modifications:
 - Added support shortcuts dictionary
 - Added Get Text from input under menu selected item
 
-### [TCAW 2.0](https://www.icloud.com/shortcuts/2d2bb5a9aed54b159453972156604e5a)
+### [TCAW 2.0](https://www.icloud.com/shortcuts/85f8e0332d2c4f92978b45d94f8303c5)
 - Main shortcut
 ### [Sub menu lib](https://www.icloud.com/shortcuts/bbda1a8781754297bdcdf4d0714e8f65)
 *required
