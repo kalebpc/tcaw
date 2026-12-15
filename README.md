@@ -5,6 +5,7 @@ Version 2.1.2 - 2026-12-14
 
 - Added Food input
 - Added toggle to hide/show main menu icons
+- Food input now saves to food.json instead of data.csv
 
 Version 2.11 Dec 12, 2026
 
@@ -22,12 +23,12 @@ Minor modifications:
 - Added support shortcuts dictionary
 - Added Get Text from input under menu selected item
 
-### [TCAW 2.0](https://www.icloud.com/shortcuts/85f8e0332d2c4f92978b45d94f8303c5)
+### [TCAW 2.0](https://www.icloud.com/shortcuts/b720a39efccf483db733ff89eef6a9bc)
 - Main shortcut
-### [Sub menu lib](https://www.icloud.com/shortcuts/bbda1a8781754297bdcdf4d0714e8f65)
+### [Sub menu lib](https://www.icloud.com/shortcuts/5f974d0bf30e40f5938d6b110ecc57ac)
 *required
 - Run by TCAW 2.0 for submenu
-### [Storage lib](https://www.icloud.com/shortcuts/9ed42df50bec47868a0292817ff3120c)
+### [Storage lib](https://www.icloud.com/shortcuts/52bfbba358cf4d4e8ecde64b192a2ee7)
 *required
 - Target this shortcut using a daily automation to automatically save inputs to data.csv
 - Not directly run from TCAW 2.0
