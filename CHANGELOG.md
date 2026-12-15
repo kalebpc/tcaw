@@ -9,6 +9,8 @@
 ### Added
 - Food input
 - Toggle to hide/show main menu icons in options menu
+### Changed
+- Food input saves to food.json instead of data.csv
 
 ## 2.1.1 - 2026-12-12
 ### Added
