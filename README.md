@@ -6,6 +6,7 @@ Version 2.1.2 - 2026-12-14
 - Added Food input
 - Added toggle to hide/show main menu icons
 - Food input now saves to food.json instead of data.csv
+- Sanitize food input in submenu shortcut
 
 Version 2.11 Dec 12, 2026
 
@@ -25,7 +26,7 @@ Minor modifications:
 
 ### [TCAW 2.0](https://www.icloud.com/shortcuts/b720a39efccf483db733ff89eef6a9bc)
 - Main shortcut
-### [Sub menu lib](https://www.icloud.com/shortcuts/5f974d0bf30e40f5938d6b110ecc57ac)
+### [Sub menu lib](https://www.icloud.com/shortcuts/24450536988247bab00d169646e71f7c)
 *required
 - Run by TCAW 2.0 for submenu
 ### [Storage lib](https://www.icloud.com/shortcuts/52bfbba358cf4d4e8ecde64b192a2ee7)
