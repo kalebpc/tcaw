@@ -11,6 +11,7 @@
 - Toggle to hide/show main menu icons in options menu
 ### Changed
 - Food input saves to food.json instead of data.csv
+- Sanitize food input in submenu shortcut
 
 ## 2.1.1 - 2026-12-12
 ### Added
