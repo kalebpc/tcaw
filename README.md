@@ -17,11 +17,11 @@ Removed
 
 ### [TCAW 3.0 Submenu lib](https://www.icloud.com/shortcuts/9d7be415a614474cbbbdd86a8c9cb674)
 
-### [TCAW 3.0 Food lib](https://www.icloud.com/shortcuts/b53fc22fa46f42e0bd4490fae52cf0d3)
+### [TCAW 3.0 Food lib](https://www.icloud.com/shortcuts/3d4cbb98aa414bee9f6be43f84c9ad33)
 
 ### [TCAW 3.0 Scan Barcode lib](https://www.icloud.com/shortcuts/d5be6779024d4243b283fbb7bfbc4077)
 
-### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/b72633cf89fc415da7d2f2cfdea4f43b)
+### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/bd58b8954aac431c8dd12d0efdb2ad27)
 
 ### [TCAW 3.0 Storage lib](https://www.icloud.com/shortcuts/b07bdbdc05ae4d89bbdf38c56042200b)
 
