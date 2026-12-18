@@ -1,5 +1,34 @@
 ## Track Calories and Weight
-### TCAW 2.0 and 3 support lib shortcuts. 4 Shortcuts that make one "app".
+### TCAW 3.0 and 6 support lib shortcuts. 7 Shortcuts that make one "app".
+
+3.0.0 - 2026-12-18
+Added
+- Scan barcode to load food info from https://world.openfoodfacts.org
+- Food Query stores json from get request to Files > TCAW 3.0 >
+  - cache > barcode.json
+  - food > food.json
+- Choose from previously scanned food when adding to daily log
+Changed
+- New Submenu
+Removed
+- Calories and macros individual input
+
+### [TCAW 3.0](https://www.icloud.com/shortcuts/7f19e48726914f93beb6c1bb1da10a90)
+
+### [Submenu lib](https://www.icloud.com/shortcuts/9d7be415a614474cbbbdd86a8c9cb674)
+
+### [Food lib](https://www.icloud.com/shortcuts/b53fc22fa46f42e0bd4490fae52cf0d3)
+
+### [Scan Barcode lib](https://www.icloud.com/shortcuts/d5be6779024d4243b283fbb7bfbc4077)
+
+### [Food Query lib](https://www.icloud.com/shortcuts/b72633cf89fc415da7d2f2cfdea4f43b)
+
+### [Storage lib](https://www.icloud.com/shortcuts/b07bdbdc05ae4d89bbdf38c56042200b)
+
+### [Average Calories lib](https://www.icloud.com/shortcuts/f64a81b9bb6742ee993a7e456ed802e8)
+
+
+
 
 Version 2.1.2 - 2026-12-14
 
