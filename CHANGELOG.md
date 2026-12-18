@@ -1,9 +1,14 @@
-## Unreleased
+## 3.0.0 - 2026-12-18
 ### Added
-- Log foods by scanning barcode
-- Calories and macros automatically totaled from Food input
+- Scan barcode to load food info from https://world.openfoodfacts.org
+- Food Query stores json from get request to Files > TCAW 3.0 >
+  - cache > barcode.json
+  - food > food.json
+- Choose from previously scanned food when adding to daily log
+### Changed
+- New Submenu
 ### Removed
-- Calories and macros input
+- Calories and macros individual input
 
 ## 2.1.2 - 2026-12-14
 ### Added
