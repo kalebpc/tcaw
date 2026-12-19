@@ -1,5 +1,29 @@
 ## Track Calories and Weight
-### TCAW 3.0 and 6 support lib shortcuts. 7 Shortcuts that make one "app".
+### TCAW 3.0 and 5 support lib shortcuts. 6 Shortcuts that make one "app".
+
+## 3.0.1 - 2026-12-19
+### Changed
+- Update Submenu view item text formatting
+- Weight allows decimal input
+- Round total Macros to tenths when viewing
+- Scan Barcode moved into Food lib
+- In Food Query, optional url query text to find items in more open databases
+### Removed
+- Scan Barcode lib shortcut
+
+## 3.0.1 - 2026-12-19
+
+### [TCAW 3.0](https://www.icloud.com/shortcuts/05a478dbcad048b8933f222de3120fca)
+
+### [TCAW 3.0 Submenu lib](https://www.icloud.com/shortcuts/bd2a4c9bb563468e9afccb7f78e78dec)
+
+### [TCAW 3.0 Food Lib](https://www.icloud.com/shortcuts/efa22daa465c495ba0ba2820dc822c01)
+
+### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/698374d3ccff4ed09084be287e82ba9f)
+
+### [TCAW 3.0 Storage lib](https://www.icloud.com/shortcuts/c495daa1bc2f454589d53932fc7e9f12)
+
+### [TCAW 3.0 Average Calories lib](https://www.icloud.com/shortcuts/0513d363605b445cb82ec40f83000bcb)
 
 3.0.0 - 2026-12-18
 Added
@@ -12,21 +36,6 @@ Changed
 - New Submenu
 Removed
 - Calories and macros individual input
-
-### [TCAW 3.0](https://www.icloud.com/shortcuts/7f19e48726914f93beb6c1bb1da10a90)
-
-### [TCAW 3.0 Submenu lib](https://www.icloud.com/shortcuts/9d7be415a614474cbbbdd86a8c9cb674)
-
-### [TCAW 3.0 Food lib](https://www.icloud.com/shortcuts/3d4cbb98aa414bee9f6be43f84c9ad33)
-
-### [TCAW 3.0 Scan Barcode lib](https://www.icloud.com/shortcuts/d5be6779024d4243b283fbb7bfbc4077)
-
-### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/bd58b8954aac431c8dd12d0efdb2ad27)
-
-### [TCAW 3.0 Storage lib](https://www.icloud.com/shortcuts/b07bdbdc05ae4d89bbdf38c56042200b)
-
-### [TCAW 3.0 Average Calories lib](https://www.icloud.com/shortcuts/f64a81b9bb6742ee993a7e456ed802e8)
-
 
 
 
