@@ -1,3 +1,13 @@
+## 3.0.1 - 2026-12-19
+### Changed
+- Update Submenu view item text formatting
+- Weight allows decimal input
+- Round total Macros to tenths when viewing
+- Scan Barcode moved into Food lib
+- In Food Query, optional url query text to find items in more open databases
+### Removed
+- Scan Barcode lib shortcut
+
 ## 3.0.0 - 2026-12-18
 ### Added
 - Scan barcode to load food info from https://world.openfoodfacts.org
