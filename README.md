@@ -11,8 +11,6 @@
 ### Removed
 - Scan Barcode lib shortcut
 
-## 3.0.1 - 2026-12-19
-
 ### [TCAW 3.0](https://www.icloud.com/shortcuts/05a478dbcad048b8933f222de3120fca)
 
 ### [TCAW 3.0 Submenu lib](https://www.icloud.com/shortcuts/bd2a4c9bb563468e9afccb7f78e78dec)
@@ -24,7 +22,7 @@
 ### [TCAW 3.0 Storage lib](https://www.icloud.com/shortcuts/c495daa1bc2f454589d53932fc7e9f12)
 
 ### [TCAW 3.0 Average Calories lib](https://www.icloud.com/shortcuts/0513d363605b445cb82ec40f83000bcb)
-
+---
 3.0.0 - 2026-12-18
 Added
 - Scan barcode to load food info from https://world.openfoodfacts.org
