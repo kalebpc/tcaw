@@ -17,7 +17,7 @@
 
 ### [TCAW 3.0 Food Lib](https://www.icloud.com/shortcuts/efa22daa465c495ba0ba2820dc822c01)
 
-### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/698374d3ccff4ed09084be287e82ba9f)
+### [TCAW 3.0 Food Query lib](https://www.icloud.com/shortcuts/62be7ad282c948129a804ae7e29b16c3)
 
 ### [TCAW 3.0 Storage lib](https://www.icloud.com/shortcuts/c495daa1bc2f454589d53932fc7e9f12)
 
