@@ -6,6 +6,7 @@
 - Choose From food also includes custom foods
 - Storage lib saving food log to dictionary json file instead of appending to txt file
 
+
 ## 3.0.1 - 2026-12-19
 ### Changed
 - Update Submenu view item text formatting
