@@ -3,8 +3,8 @@
 
 ## 3.0.3 - 2026-12-23
 ### Added
--Add food by typing barcode; helpful for fruits and vegetables
--Add new serving types for serving size in Options menu ex. tsp, tbsp, cup, can etc.
+- Add food by typing barcode; helpful for fruits and vegetables
+- Add new serving types for serving size in Options menu ex. tsp, tbsp, cup, can etc.
 
 ### [TCAW 3.0](https://www.icloud.com/shortcuts/15086b11f96544fc9e23c236f5f5e68f)
 
