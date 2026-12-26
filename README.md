@@ -1,5 +1,6 @@
 ## Track Calories and Weight
 ### TCAW 3.0 and 5 support lib shortcuts. 6 Shortcuts that make one "app".
+Scan/manual enter barcodes to save food info from https://world.openfoodfacts.org
 
 ## 3.0.3 - 2026-12-23
 ### Added
